@@ -1,0 +1,22 @@
+name = "oeis_a376287_r1_h1"
+keywords = ["math", "lean4", "number-theory", "oeis"]
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "OMAStatements"
+globs = ["OMAStatements.+"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "OMAReductions"
+globs = ["OMAReductions.+"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
